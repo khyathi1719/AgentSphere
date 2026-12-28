@@ -1,0 +1,17 @@
+# Python environment and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local app data (contains demo accounts, HMAC secrets, and chat history)
+agentsphere.db
+
+# Local API credentials
+.streamlit/secrets.toml
+.env
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
